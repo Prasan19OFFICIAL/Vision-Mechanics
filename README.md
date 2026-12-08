@@ -1,6 +1,6 @@
 # Vision Mechanics: 
  
-**BY: R TARUN RAGAV**
+**BY: PRASANNA D S**
 
  Features robust multi-object ball detection and a pure-math Delaunay triangulation engine for monocular 3D face telemetry. Calculates spatial depth and deviation angles natively. 
 
